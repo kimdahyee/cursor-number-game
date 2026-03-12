@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.numbergame.app-mergeDebugResources-2:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "/private/var/folders/mv/_znpc8550gvbq04n1p_t7vjh0000gn/T/cursor-sandbox-cache/2d0395ea0225c5217d4682f3a4b8a050/gradle/caches/8.10.2/transforms/850195dc6c316e3d7f08b00858da0a28/transformed/appcompat-1.6.1/res/values-ldltr-v21/values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}
